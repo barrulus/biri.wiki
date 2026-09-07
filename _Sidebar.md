@@ -28,6 +28,7 @@
 *   [Introduction](./Configuration:-Introduction)
 *   [Input](./Configuration:-Input)
 *   [Outputs](./Configuration:-Outputs)
+*   [Virtual Outputs](./Virtual-Outputs)
 *   [Key Bindings](./Configuration:-Key-Bindings)
 *   [Switch Events](./Configuration:-Switch-Events)
 *   [Layout](./Configuration:-Layout)
