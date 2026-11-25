@@ -52,3 +52,7 @@
 *   [Fractional Layout](./Development:-Fractional-Layout)
 *   [Redraw Loop](./Development:-Redraw-Loop)
 *   [Animation Timing](./Development:-Animation-Timing)
+
+## Support biri
+
+*   [Support on Ko-fi](https://ko-fi.com/barrulus)
